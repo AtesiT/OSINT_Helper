@@ -1,0 +1,4 @@
+[
+  {"full_name": "octocat/Hello-World", "name": "Hello-World", "fork": false, "homepage": "https://example.com/hello", "description": "My first repository", "stargazers_count": 2500},
+  {"full_name": "octocat/Spoon-Knife", "name": "Spoon-Knife", "fork": true, "homepage": "", "description": "forked", "stargazers_count": 0}
+]

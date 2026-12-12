@@ -1,0 +1,5 @@
+[
+  {"issuer_ca_id": 183267, "issuer_name": "C=US, O=Google Trust Services, CN=WR2", "common_name": "example.com", "name_value": "example.com\nwww.example.com", "id": 10505066311, "entry_timestamp": "2024-08-22T03:10:13.209", "not_before": "2024-08-22T00:00:00", "not_after": "2024-11-20T23:59:59", "serial_number": "3f1a", "result_count": 3},
+  {"issuer_ca_id": 183267, "issuer_name": "C=US, O=Google Trust Services, CN=WR2", "common_name": "api.example.com", "name_value": "*.api.example.com\napi.example.com", "id": 10505066312, "entry_timestamp": "2024-08-22T03:10:14.209", "not_before": "2024-08-22T00:00:00", "not_after": "2024-11-20T23:59:59", "serial_number": "3f1b", "result_count": 2},
+  {"issuer_ca_id": 183267, "issuer_name": "C=US, O=Google Trust Services, CN=WR2", "common_name": "mail.example.com", "name_value": "mail.example.com\nadmin@example.com", "id": 10505066313, "entry_timestamp": "2024-08-22T03:10:15.209", "not_before": "2024-08-22T00:00:00", "not_after": "2024-11-20T23:59:59", "serial_number": "3f1c", "result_count": 2}
+]

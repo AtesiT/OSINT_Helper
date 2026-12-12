@@ -1,0 +1,4 @@
+[["timestamp","original","statuscode","mimetype"],
+ ["19980812190633","http://example.com/","200","text/html"],
+ ["20150321000000","http://example.com/about","200","text/html"],
+ ["20230101120000","http://example.com/gone","404","text/html"]]

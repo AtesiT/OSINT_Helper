@@ -1,0 +1,9 @@
+{
+  "_comment": "Workspace config. Copy to .attest/attest.json (or pass -w). All fields optional.",
+  "sources": {
+    "github": {}
+  },
+  "defaults": {
+    "dns_server": "8.8.8.8"
+  }
+}
